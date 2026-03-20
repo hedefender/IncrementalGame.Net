@@ -1,0 +1,11 @@
+id,Name,Base_Cost,Base_Revenue,Growth_Rate,Prod_Speed
+1,Automated Ore Sorter,10,1,1.07,10
+2,Lunar Dust Harvester,60,5,1.075,30
+3,Methane Ice Extractor,720,50,1.08,60
+4,Deep-Core Drill Rig,8640,400,1.085,120
+5,Exotic Gas Processor,103680,3200,1.09,240
+6,Asteroid Surface Scraper,1244160,25600,1.095,300
+7,Titan Hydrocarbon Refinery,14930000,204800,1.1,220
+8,Quantum Crystal Synthesizer,179160000,1638400,1.12,250
+9,Dark Matter Accumulator,2150000000,13107200,1.14,280
+10,Singularity Energy Tap,25800000000,104857600,1.15,300

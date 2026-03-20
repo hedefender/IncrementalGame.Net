@@ -1,0 +1,101 @@
+Upgrade_ID,Business_ID,Name,Cost,Multiplier,Effect,Required
+1,1,High-Speed Belts,100,2,Double Automated Ore Sorter Revenue,25
+2,1,Efficiency Algorithms,500,3,Triple Automated Ore Sorter Revenue,50
+3,1,Magnetic Separation,2500,4,Quadruple Automated Ore Sorter Revenue,75
+4,1,Automated Quality Control,10000,5,Quintuple Automated Ore Sorter Revenue,100
+5,1,Multi-Spectrum Scanning,50000,6,Sextuple Automated Ore Sorter Revenue,125
+6,1,AI-Driven Calibration,250000,7,Septuple Automated Ore Sorter Revenue,150
+7,1,Zero-Waste Reclamation,1250000,8,8 Times Automated Ore Sorter Revenue,175
+8,1,Hyper-Sorting Cluster,6250000,9,9 Times Automated Ore Sorter Revenue,200
+9,1,Self-Optimizing Firmware,31250000,10,10 Times Automated Ore Sorter Revenue,250
+10,1,Galactic Ore Nexus Integration,156250000,12,12 Times Automated Ore Sorter Revenue,300
+11,2,Advanced Filters,1200,2,Double Lunar Dust Harvester Revenue,25
+12,2,Gravity Assist Scoop,8000,3,Triple Lunar Dust Harvester Revenue,50
+13,2,Solar Wind Capture,50000,4,Quadruple Lunar Dust Harvester Revenue,75
+14,2,Regolith Compaction System,300000,5,Quintuple Lunar Dust Harvester Revenue,100
+15,2,Fine Particulate Sieves,1800000,6,Sextuple Lunar Dust Harvester Revenue,125
+16,2,Mass Spectrometry Analysis,10800000,7,Septuple Lunar Dust Harvester Revenue,150
+17,2,Perpetual Motion Harvesters,64800000,8,8 Times Lunar Dust Harvester Revenue,175
+18,2,Lunar Colony Supply Contract,388800000,9,9 Times Lunar Dust Harvester Revenue,200
+19,2,Dust-to-Power Converter,2332800000,10,10 Times Lunar Dust Harvester Revenue,250
+20,2,Hyper-Density Storage Array,14000000000,12,12 Times Lunar Dust Harvester Revenue,300
+21,3,Thermal Regulators,15000,2,Double Methane Ice Extractor Revenue,25
+22,3,Sonic Vibrations,100000,4,Triple Methane Ice Extractor Revenue,50
+23,3,Deep Permafrost Probe,600000,5,Quituple Methane Ice Extractor Revenue,75
+24,3,Liquefaction Module,3600000,6,Sextuple Methane Ice Extractor Revenue,100
+25,3,Atmospheric Condensation Array,21600000,7,Septuple Methane Ice Extractor Revenue,125
+26,3,Isotope Separation Chamber,129600000,8,8 Times Methane Ice Extractor Revenue,150
+27,3,Auto-Siphon Technology,777600000,9,9 Times Methane Ice Extractor Revenue,175
+28,3,Jovian Moon Transport Network,4665600000,10,10 Times Methane Ice Extractor Revenue,200
+29,3,Advanced Cryogenic Pumping,27993600000,12,12 Times Methane Ice Extractor Revenue,250
+30,3,Self-Replicating Extractor Drones,167961600000,15,15 Times Methane Ice Extractor Revenue,300
+31,4,Tungsten Carbide Bits,150000,2,Double Deep-Core Drill Rig Revenue,25
+32,4,Modular Power Core,1000000,3,Triple Deep-Core Drill Rig Revenue,50
+33,4,Seismic Resonance Mapping,7000000,4,Quadruple Deep-Core Drill Rig Revenue,75
+34,4,Magma Cooling Injection,50000000,5,Quituple Deep-Core Drill Rig Revenue,100
+35,4,Subterranean Tunnel Support,350000000,6,Sextuple Deep-Core Drill Rig Revenue,125
+36,4,Gravitational Anomaly Detection,2450000000,7,Septuple Deep-Core Drill Rig Revenue,150
+37,4,Planetary Shield Augmentation,17150000000,8,8 Times Deep-Core Drill Rig Revenue,175
+38,4,Telemetric Core Samples,120050000000,9,9 Times Deep-Core Drill Rig Revenue,200
+39,4,Multi-Phase Excavation Lasers,840350000000,10,10 Times Deep-Core Drill Rig Revenue,250
+40,4,Wormhole Transportation Link,5882450000000,12,12 Times Deep-Core Drill Rig Revenue,300
+41,5,Cryogenic Compression,1500000,2,Double Exotic Gas Processor Revenue,25
+42,5,Plasma Containment,10000000,3,Triple Exotic Gas Processor Revenue,50
+43,5,Fusion Catalysis,80000000,4,Quadruple Exotic Gas Processor Revenue,75
+44,5,Zero-Point Energy Feed,500000000,5,Quituple Exotic Gas Processor Revenue,100
+45,5,Temporal Stabilization Field,4000000000,6,Sextuple Exotic Gas Processor Revenue,125
+46,5,Interstellar Gas Vending Contract,32000000000,7,Septuple Exotic Gas Processor Revenue,150
+47,5,Exotic Isotope Enrichment,256000000000,8,8 Times Exotic Gas Processor Revenue,175
+48,5,Void-Drawn Extraction,2048000000000,9,9 Times Exotic Gas Processor Revenue,200
+49,5,Higgs Field Manipulation,16384000000000,10,10 Times Exotic Gas Processor Revenue,250
+50,5,Sentient AI Processor Core,131072000000000,12,12 Times Exotic Gas Processor Revenue,300
+51,6,Inertial Dampeners,15000000,2,Double Asteroid Surface Scraper Revenue,25
+52,6,Nanobot Repair Swarm,100000000,3,Triple Asteroid Surface Scraper Revenue,50
+53,6,Enhanced Surface Grips,800000000,4,Quadruple Asteroid Surface Scraper Revenue,75
+54,6,Asteroid Cloaking Device,6000000000,5,Quituple Asteroid Surface Scraper Revenue,100
+55,6,Microgravity Thruster Control,45000000000,6,Sextuple Asteroid Surface Scraper Revenue,125
+56,6,Trans-Neptunian Object License,337500000000,7,Septuple Asteroid Surface Scraper Revenue,150
+57,6,Kinetic Energy Harvesters,2531250000000,8,8 Times Asteroid Surface Scraper Revenue,175
+58,6,Automated Swarm Mining Protocol,18984375000000,9,9 Times Asteroid Surface Scraper Revenue,200
+59,6,Planetary Ring Debris Clearance,142382812500000,10,10 Times Asteroid Surface Scraper Revenue,250
+60,6,Kuiper Belt Expansion,1067871093750000,12,12 Times Asteroid Surface Scraper Revenue,300
+61,7,Atmospheric Scrubbers,150000000,2,Double Titan Hydrocarbon Refinery Revenue,25
+62,7,Automated Fleet Logistics,1000000000,3,Triple Titan Hydrocarbon Refinery Revenue,50
+63,7,Molecular Filtering System,8000000000,4,Quadruple Titan Hydrocarbon Refinery Revenue,75
+64,7,Bio-Hydrocarbon Conversion,60000000000,5,Quituple Titan Hydrocarbon Refinery Revenue,100
+65,7,Pressure-Resistant Pipelines,450000000000,6,Sextuple Titan Hydrocarbon Refinery Revenue,125
+66,7,Global Refining Hub Network,3375000000000,7,Septuple Titan Hydrocarbon Refinery Revenue,150
+67,7,Cryo-Tidal Power Generators,25312500000000,8,8 Times Titan Hydrocarbon Refinery Revenue,175
+68,7,Methane Sea Dredging Fleet,189843750000000,9,9 Times Titan Hydrocarbon Refinery Revenue,200
+69,7,Inter-System Fuel Export Contract,1423828125000000,10,10 Times Titan Hydrocarbon Refinery Revenue,250
+70,7,Artificial Life Support Module,10678710937500000,12,12 Times Titan Hydrocarbon Refinery Revenue,300
+71,8,Lattice Stabilization,1500000000,2,Double Quantum Crystal Synthesizer Revenue,25
+72,8,Zero-G Fabrication,10000000000,3,Triple Quantum Crystal Synthesizer Revenue,50
+73,8,Entangled Particle Boost,80000000000,4,Quadruple Quantum Crystal Synthesizer Revenue,75
+74,8,Resonant Frequency Tuning,600000000000,5,Quituple Quantum Crystal Synthesizer Revenue,100
+75,8,Higher-Dimensional Casing,4800000000000,6,Sextuple Quantum Crystal Synthesizer Revenue,125
+76,8,Space-Time Crystal Implants,38400000000000,7,Septuple Quantum Crystal Synthesizer Revenue,150
+77,8,Quantum Entanglement Links,307200000000000,8,8 Times Quantum Crystal Synthesizer Revenue,175
+78,8,Parallel Universe Synthesis,2457600000000000,9,9 Times Quantum Crystal Synthesizer Revenue,200
+79,8,Universal Constant Override,19660800000000000,10,10 Times Quantum Crystal Synthesizer Revenue,250
+80,8,God-Tier Crystal Processing Unit,157286400000000000,12,12 Times Quantum Crystal Synthesizer Revenue,300
+81,9,Vacuum Shielding,15000000000,2,Double Dark Matter Accumulator Revenue,25
+82,9,Hawking Radiation Funnel,100000000000,3,Triple Dark Matter Accumulator Revenue,50
+83,9,Anti-Matter Collector Array,800000000000,4,Quadruple Dark Matter Accumulator Revenue,75
+84,9,Micro-Singularity Containment,7000000000000,5,Quituple Dark Matter Accumulator Revenue,100
+85,9,Event Horizon Scanners,60000000000000,6,Sextuple Dark Matter Accumulator Revenue,125
+86,9,Exotic Baryon Harvesting,500000000000000,7,Septuple Dark Matter Accumulator Revenue,150
+87,9,Intergalactic Dark Web Sales,4000000000000000,8,8 Times Dark Matter Accumulator Revenue,175
+88,9,Unstable Particle Accelerator,32000000000000000,9,9 Times Dark Matter Accumulator Revenue,200
+89,9,Temporal Recursion Loop,256000000000000000,10,10 Times Dark Matter Accumulator Revenue,250
+90,9,Chronosynclastic Infundibulum,2048000000000000000,12,12 Times Dark Matter Accumulator Revenue,300
+91,10,Event Horizon Regulator,150000000000,2,Double Singularity Energy Tap Revenue,25
+92,10,Dyson Swarm Integration,1000000000000,4,Quadruple Singularity Energy Tap Revenue,50
+93,10,Universal Gravimetric Stabilizer,10000000000000,5,Quituple Singularity Energy Tap Revenue,75
+94,10,Parallel Reality Power Feed,100000000000000,6,Sextuple Singularity Energy Tap Revenue,100
+95,10,Eternal Energy Condenser,1000000000000000,7,Septuple Singularity Energy Tap Revenue,125
+96,10,Cosmic String Harnessing,10000000000000000,8,8 Times Singularity Energy Tap Revenue,150
+97,10,Multiverse Expansion Rights,100000000000000000,9,9 Times Singularity Energy Tap Revenue,175
+98,10,Temporal Jump Start Kit,1000000000000000000,10,10 Times Singularity Energy Tap Revenue,200
+99,10,Reality Anchor System,10000000000000000000,12,12 Times Singularity Energy Tap Revenue,250
+100,10,Big Crunch Protection Package,100000000000000000000,15,15 Times Singularity Energy Tap Revenue,300

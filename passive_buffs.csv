@@ -1,0 +1,51 @@
+buff_id,achievement_id,Description,Bonus_Multiplier
+1,1,Ore Sorter Automation Complete,1.11
+2,2,Enhanced Sorter Throughput,1.14
+3,3,Global Sorter Optimization,1.17
+4,4,Lunar Dust Harvester Initialized,1.2
+5,5,Fine Particle Collection Mastery,1.23
+6,6,Certified Lunar Operations,1.26
+7,7,Methane Ice Extraction Basic Training,1.29
+8,8,Permafrost Drilling Expertise,1.32
+9,9,Cryogenic Resource Management Certification,1.35
+10,10,Deep Core Drill Rig Deployment,1.38
+11,11,Mantle Access Protocol Unlocked,1.41
+12,12,Planetary Core Access Authorized,1.44
+13,13,Exotic Gas Processor Online,1.47
+14,14,Noble Gas Production Efficiency,1.5
+15,15,Atmosphere Harvesting License,1.53
+16,16,Asteroid Scraper First Contact,1.56
+17,17,Belt Mining Strategy Optimized,1.59
+18,18,Kuiper Belt Access Granted,1.62
+19,19,Hydrocarbon Refinery Setup,1.65
+20,20,Kraken Oil Processing Efficiency,1.68
+21,21,Interstellar Fuel Supplier Status,1.71
+22,22,Quantum Synthesizer Basic Operation,1.74
+23,23,Crystal Growth Acceleration,1.77
+24,24,Multi-Dimensional Gemstone Output,1.8
+25,25,Dark Matter Accumulator Active,1.83
+26,26,Void Particle Collection Improved,1.86
+27,27,Universal Resource Hoarding Certification,1.89
+28,28,Singularity Energy Tap Activated,1.92
+29,29,Event Horizon Power Generation Stable,1.95
+30,30,Infinite Energy Source Established,1.98
+31,1,Ore Sorter Revenue Boost (25 units),2.01
+32,4,Lunar Harvester Speed Boost (10 units),2.04
+33,7,Methane Extractor Revenue Boost (10 units),2.07
+34,10,Drill Rig Production Speed (10 units),2.1
+35,13,Gas Processor Revenue Boost (10 units),2.13
+36,16,Scraper Production Speed (10 units),2.16
+37,19,Refinery Revenue Boost (10 units),2.19
+38,22,Synthesizer Production Speed (10 units),2.22
+39,25,Accumulator Revenue Boost (10 units),2.25
+40,28,Energy Tap Production Speed (10 units),2.28
+41,2,Ore Sorter Revenue Boost (50 units),2.31
+42,5,Lunar Harvester Speed Boost (25 units),2.34
+43,8,Methane Extractor Revenue Boost (25 units),2.37
+44,11,Drill Rig Production Speed (25 units),2.4
+45,14,Gas Processor Revenue Boost (25 units),2.43
+46,17,Scraper Production Speed (25 units),2.46
+47,20,Refinery Revenue Boost (25 units),2.49
+48,23,Synthesizer Production Speed (25 units),2.52
+49,26,Accumulator Revenue Boost (25 units),2.55
+50,29,Energy Tap Production Speed (25 units),2.58

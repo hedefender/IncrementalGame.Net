@@ -1,0 +1,31 @@
+Achievement_ID,Business_ID,Title,Requirement_Count
+1,1,First Sorter Acquired,1
+2,1,Sorter Apprentice,25
+3,1,Sorter Specialist,50
+4,2,Lunar Rookie,10
+5,2,Dust Gatherer,25
+6,2,Certified Harvester,50
+7,3,Ice Picker,10
+8,3,Permafrost Pioneer,25
+9,3,Cryo-Baron,50
+10,4,Shallow Bore,10
+11,4,Mantle Penetrator,25
+12,4,Planetary Core Reacher,50
+13,5,Small Gas Leak,10
+14,5,Noble Gas Merchant,25
+15,5,Atmosphere Thief,50
+16,6,First Scratch,10
+17,6,Asteroid Miner,25
+18,6,Belt Sweeper,50
+19,7,Crude Processing,10
+20,7,Kraken Oil Mogul,25
+21,7,Hydrocarbon King,50
+22,8,Basic Structure,10
+23,8,Crystal Farmer,25
+24,8,Gemstone God,50
+25,9,Tiny Black Spot,10
+26,9,Void Collector,25
+27,9,Universe Hoarder,50
+28,10,Safe Distance,10
+29,10,Event Horizon Manager,25
+30,10,Infinite Power Source,50

@@ -1,0 +1,233 @@
+<Window x:Class="IncrementalGame.Net.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Incremental Business Empire (.NET)" Height="720" Width="1280"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Top Panel (Stats & Audio) -->
+        <Border Grid.Row="0" BorderBrush="Gray" BorderThickness="1" CornerRadius="5" Padding="10" Margin="0,0,0,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Stats & Buy Multiplier -->
+                <StackPanel Grid.Column="0" Orientation="Horizontal">
+                    <StackPanel>
+                        <TextBlock x:Name="MoneyTextBlock" Text="Money: $0.00" FontSize="24" FontWeight="Bold" Foreground="DarkGreen"/>
+                        <TextBlock x:Name="RpsTextBlock" Text="Revenue/sec: $0.00" FontSize="16" Foreground="DarkBlue"/>
+                    </StackPanel>
+                    
+                    <Border Margin="30,0,0,0" BorderBrush="#DDD" BorderThickness="1" CornerRadius="5" Padding="10">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Buy Multiplier:" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="SemiBold"/>
+                            <RadioButton x:Name="Buy1" Content="x1" IsChecked="True" GroupName="BuyMult" Margin="5,0" Checked="BuyMultiplier_Checked"/>
+                            <RadioButton x:Name="Buy10" Content="x10" GroupName="BuyMult" Margin="5,0" Checked="BuyMultiplier_Checked"/>
+                            <RadioButton x:Name="Buy100" Content="x100" GroupName="BuyMult" Margin="5,0" Checked="BuyMultiplier_Checked"/>
+                            <RadioButton x:Name="BuyMax" Content="Max" GroupName="BuyMult" Margin="5,0" Checked="BuyMultiplier_Checked"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <!-- Audio placeholder -->
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="Vol:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                    <Slider x:Name="VolumeSlider" Width="100" Minimum="0" Maximum="100" Value="100" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <Button x:Name="MuteButton" Content="🔊" Width="40" Height="30" FontSize="16"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Main Content (Businesses and Upgrades) -->
+        <TabControl Grid.Row="1" x:Name="MainTabControl" SelectionChanged="MainTabControl_SelectionChanged">
+            <!-- Businesses Tab -->
+            <TabItem Header="Businesses" FontSize="14">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <ItemsControl x:Name="BusinessesItemsControl" Margin="10">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <UniformGrid Columns="2" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="Gray" BorderThickness="1" Margin="5" Padding="10" CornerRadius="5">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Text="{Binding Model.Name}" FontWeight="Bold" FontSize="14"/>
+                                            <TextBlock Text="{Binding Content, ElementName=OwnedProxy}"/>
+                                            <TextBlock Text="{Binding Content, ElementName=RevProxy}"/>
+                                            <ProgressBar Value="{Binding Content, ElementName=ProgProxy}" Maximum="1" Height="20" Margin="0,5,10,0" />
+                                            <Label x:Name="OwnedProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                            <Label x:Name="RevProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                            <Label x:Name="ProgProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                        </StackPanel>
+
+                                        <Button Grid.Column="1" Content="{Binding Content, ElementName=BuyProxy}" 
+                                                Tag="{Binding}" Click="BuyBusiness_Click" 
+                                                Width="150" Height="40" VerticalAlignment="Center" />
+                                        <Label x:Name="BuyProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Upgrades Tab -->
+            <TabItem Header="Upgrades" FontSize="14" x:Name="UpgradesTabItem">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <ItemsControl x:Name="UpgradesItemsControl" Margin="10">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="Goldenrod" BorderThickness="2" Margin="5" Padding="10" CornerRadius="5">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Text="{Binding Name}" FontWeight="Bold" FontSize="14"/>
+                                            <TextBlock Text="{Binding Effect}" FontSize="12" TextWrapping="Wrap" Margin="0,2,0,2"/>
+                                            <TextBlock Text="{Binding Content, ElementName=TargetProxy}" FontStyle="Italic" FontSize="11"/>
+                                            <Label x:Name="TargetProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                        </StackPanel>
+
+                                        <Button Grid.Column="1" Content="{Binding Content, ElementName=BuyUpgProxy}"
+                                                Tag="{Binding}" Click="BuyUpgrade_Click"
+                                                Width="150" Height="40" VerticalAlignment="Center"/>
+                                        <Label x:Name="BuyUpgProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </TabItem>
+            <!-- Achievements Tab -->
+            <TabItem Header="Achievements" FontSize="14">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <ItemsControl x:Name="AchievementsItemsControl" Margin="10">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="DeepSkyBlue" BorderThickness="2" Margin="5" Padding="10" CornerRadius="5">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+                                        
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Text="{Binding Title}" FontWeight="Bold" FontSize="14"/>
+                                            <TextBlock Text="{Binding Content, ElementName=AchReqProxy}" FontSize="12" Margin="0,2,0,0" Foreground="Gray"/>
+                                            <TextBlock Text="{Binding Content, ElementName=AchEffectProxy}" FontSize="12" Margin="0,2,0,0" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                                            <ProgressBar Value="{Binding Content, ElementName=AchProgProxy}" Maximum="100" Height="10" Margin="0,5,10,0"/>
+                                            <TextBlock Text="{Binding Content, ElementName=AchStatusProxy}" FontSize="11" FontStyle="Italic"/>
+                                            
+                                            <Label x:Name="AchReqProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                            <Label x:Name="AchEffectProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                            <Label x:Name="AchProgProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                            <Label x:Name="AchStatusProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                        </StackPanel>
+
+                                        <Button Grid.Column="1" Content="Affirm" 
+                                                Tag="{Binding}" Click="AffirmAchievement_Click"
+                                                Width="100" Height="30" VerticalAlignment="Center"
+                                                Visibility="{Binding Content, ElementName=AffirmVisProxy}"/>
+                                        <Label x:Name="AffirmVisProxy" Tag="{Binding}" Visibility="Collapsed" />
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- Status Tab -->
+            <TabItem Header="Revenue Analysis" FontSize="14" x:Name="StatusTabItem">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Economy Intelligence Dashboard" FontSize="20" FontWeight="Bold" Foreground="#333333" Margin="5,0,0,15"/>
+                        
+                        <ItemsControl x:Name="RevenueAnalysisItemsControl">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border BorderBrush="#DDDDDD" BorderThickness="1" CornerRadius="8" Margin="0,0,0,12" Padding="15" Background="#FFFFFF">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="2*"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="1.5*"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <!-- Business Identity -->
+                                            <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                                                <TextBlock Text="{Binding BusinessName}" FontSize="16" FontWeight="Bold" Foreground="DarkSlateBlue"/>
+                                                <TextBlock Text="{Binding UnitsOwned, StringFormat='Units: {0}'}" FontSize="12" Foreground="Gray"/>
+                                            </StackPanel>
+
+                                            <!-- Multipliers -->
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                <TextBlock Text="🛠️ Upgrades" FontSize="11" Foreground="DarkGoldenrod"/>
+                                                <TextBlock Text="{Binding UpgradeBonus, StringFormat='{}{0:F2}x'}" FontSize="14" FontWeight="SemiBold"/>
+                                                <TextBlock Text="{Binding GlobalUpgBonus, StringFormat='{}Global: {0:F2}x'}" FontSize="10" Foreground="Gray"/>
+                                            </StackPanel>
+
+                                            <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                                                <TextBlock Text="🏆 Achievements" FontSize="11" Foreground="DodgerBlue"/>
+                                                <TextBlock Text="{Binding AchievementBonus, StringFormat='{}{0:F2}x'}" FontSize="14" FontWeight="SemiBold"/>
+                                                <TextBlock Text="{Binding GlobalAchBonus, StringFormat='{}Global: {0:F2}x'}" FontSize="10" Foreground="Gray"/>
+                                            </StackPanel>
+
+                                            <!-- Financials -->
+                                            <StackPanel Grid.Column="3" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                                <TextBlock Text="Cycle Revenue" FontSize="11" Foreground="DarkGreen" HorizontalAlignment="Right"/>
+                                                <TextBlock Text="{Binding CycleRevenue, StringFormat='{}{0:C}'}" FontSize="18" FontWeight="Bold" Foreground="DarkGreen" HorizontalAlignment="Right"/>
+                                                <TextBlock Text="{Binding BaseRevenue, StringFormat='{}Base: {0:C}'}" FontSize="10" Foreground="Gray" HorizontalAlignment="Right"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
+
+        <!-- Notification Panel (Overlay) -->
+        <Border x:Name="NotificationBorder" Grid.Row="0" Grid.RowSpan="2" 
+                Background="#EE333333" BorderBrush="Gold" BorderThickness="2" 
+                CornerRadius="10" Padding="15" Margin="50"
+                VerticalAlignment="Top" HorizontalAlignment="Center"
+                Visibility="Collapsed" Opacity="0" Panel.ZIndex="100">
+            <StackPanel>
+                <TextBlock Text="🏆 Achievement Unlocked!" Foreground="Gold" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="NotificationTitleText" Text="Achievement Title" Foreground="White" FontSize="16" Margin="0,5,0,0" HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Bottom Panel (Controls) -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+            <Button Content="Save Game" Width="120" Height="30" Margin="5" Click="SaveGame_Click"/>
+            <ToggleButton x:Name="FilterUpgradesToggle" Content="Show Next Only" Width="120" Height="30" Margin="5" IsChecked="True" Click="FilterUpgrades_Click"/>
+            <Button Content="New Game" Width="120" Height="30" Margin="5" Click="NewGame_Click"/>
+            <Button Content="Exit" Width="120" Height="30" Margin="5" Click="Exit_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
