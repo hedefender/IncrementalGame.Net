@@ -99,3 +99,283 @@ Upgrade_ID,Business_ID,Name,Cost,Multiplier,Effect,Required
 98,10,Temporal Jump Start Kit,1000000000000000000,10,10 Times Singularity Energy Tap Revenue,200
 99,10,Reality Anchor System,10000000000000000000,12,12 Times Singularity Energy Tap Revenue,250
 100,10,Big Crunch Protection Package,100000000000000000000,15,15 Times Singularity Energy Tap Revenue,300
+101,1,Void Automated Ore Sorter Augmentation,1500000,1.5,Increase Automated Ore Sorter Revenue by 50%,325
+102,1,Dimensional Automated Ore Sorter Augmentation,2250000,1.5,Increase Automated Ore Sorter Revenue by 50%,350
+103,1,Omni-Channel Automated Ore Sorter Augmentation,3375000,1.5,Increase Automated Ore Sorter Revenue by 50%,375
+104,1,Quantum Automated Ore Sorter Mastery,5062500,2.0,Double Automated Ore Sorter Revenue,400
+105,1,Neural Automated Ore Sorter Augmentation,7593750,1.5,Increase Automated Ore Sorter Revenue by 50%,425
+106,1,Atomic Automated Ore Sorter Augmentation,11390625,1.5,Increase Automated Ore Sorter Revenue by 50%,450
+107,1,Reality-Warping Automated Ore Sorter Augmentation,17085937,1.5,Increase Automated Ore Sorter Revenue by 50%,475
+108,1,Singularity-Refined Automated Ore Sorter Mastery,25628906,2.0,Double Automated Ore Sorter Revenue,500
+109,1,Void Automated Ore Sorter Augmentation,38443359,1.5,Increase Automated Ore Sorter Revenue by 50%,525
+110,1,Dimensional Automated Ore Sorter Augmentation,57665039,1.5,Increase Automated Ore Sorter Revenue by 50%,550
+111,1,Omni-Channel Automated Ore Sorter Augmentation,86497558,1.5,Increase Automated Ore Sorter Revenue by 50%,575
+112,1,Quantum Automated Ore Sorter Mastery,129746337,2.0,Double Automated Ore Sorter Revenue,600
+113,1,Neural Automated Ore Sorter Augmentation,194619506,1.5,Increase Automated Ore Sorter Revenue by 50%,625
+114,1,Atomic Automated Ore Sorter Augmentation,291929260,1.5,Increase Automated Ore Sorter Revenue by 50%,650
+115,1,Reality-Warping Automated Ore Sorter Augmentation,437893890,1.5,Increase Automated Ore Sorter Revenue by 50%,675
+116,1,Singularity-Refined Automated Ore Sorter Mastery,656840835,2.0,Double Automated Ore Sorter Revenue,700
+117,1,Void Automated Ore Sorter Augmentation,985261253,1.5,Increase Automated Ore Sorter Revenue by 50%,725
+118,1,Dimensional Automated Ore Sorter Augmentation,1477891880,1.5,Increase Automated Ore Sorter Revenue by 50%,750
+119,1,Omni-Channel Automated Ore Sorter Augmentation,2216837820,1.5,Increase Automated Ore Sorter Revenue by 50%,775
+120,1,Quantum Automated Ore Sorter Mastery,3325256730,2.0,Double Automated Ore Sorter Revenue,800
+121,1,Neural Automated Ore Sorter Augmentation,4987885095,1.5,Increase Automated Ore Sorter Revenue by 50%,825
+122,1,Atomic Automated Ore Sorter Augmentation,7481827642,1.5,Increase Automated Ore Sorter Revenue by 50%,850
+123,1,Reality-Warping Automated Ore Sorter Augmentation,11222741464,1.5,Increase Automated Ore Sorter Revenue by 50%,875
+124,1,Singularity-Refined Automated Ore Sorter Mastery,16834112196,2.0,Double Automated Ore Sorter Revenue,900
+125,1,Void Automated Ore Sorter Augmentation,25251168294,1.5,Increase Automated Ore Sorter Revenue by 50%,925
+126,1,Dimensional Automated Ore Sorter Augmentation,37876752441,1.5,Increase Automated Ore Sorter Revenue by 50%,950
+127,1,Omni-Channel Automated Ore Sorter Augmentation,56815128661,1.5,Increase Automated Ore Sorter Revenue by 50%,975
+128,1,Quantum Automated Ore Sorter Mastery,85222692992,2.0,Double Automated Ore Sorter Revenue,1000
+129,2,Cryo Lunar Dust Harvester Augmentation,15000000,1.5,Increase Lunar Dust Harvester Revenue by 50%,325
+130,2,Cosmic Lunar Dust Harvester Augmentation,22500000,1.5,Increase Lunar Dust Harvester Revenue by 50%,350
+131,2,Nebula-Infused Lunar Dust Harvester Augmentation,33750000,1.5,Increase Lunar Dust Harvester Revenue by 50%,375
+132,2,Solar Lunar Dust Harvester Mastery,50625000,2.0,Double Lunar Dust Harvester Revenue,400
+133,2,Regolith Lunar Dust Harvester Augmentation,75937500,1.5,Increase Lunar Dust Harvester Revenue by 50%,425
+134,2,Mass-Spec Lunar Dust Harvester Augmentation,113906250,1.5,Increase Lunar Dust Harvester Revenue by 50%,450
+135,2,Density Lunar Dust Harvester Augmentation,170859375,1.5,Increase Lunar Dust Harvester Revenue by 50%,475
+136,2,Magnetic Lunar Dust Harvester Mastery,256289062,2.0,Double Lunar Dust Harvester Revenue,500
+137,2,Cryo Lunar Dust Harvester Augmentation,384433593,1.5,Increase Lunar Dust Harvester Revenue by 50%,525
+138,2,Cosmic Lunar Dust Harvester Augmentation,576650390,1.5,Increase Lunar Dust Harvester Revenue by 50%,550
+139,2,Nebula-Infused Lunar Dust Harvester Augmentation,864975585,1.5,Increase Lunar Dust Harvester Revenue by 50%,575
+140,2,Solar Lunar Dust Harvester Mastery,1297463378,2.0,Double Lunar Dust Harvester Revenue,600
+141,2,Regolith Lunar Dust Harvester Augmentation,1946195068,1.5,Increase Lunar Dust Harvester Revenue by 50%,625
+142,2,Mass-Spec Lunar Dust Harvester Augmentation,2919292602,1.5,Increase Lunar Dust Harvester Revenue by 50%,650
+143,2,Density Lunar Dust Harvester Augmentation,4378938903,1.5,Increase Lunar Dust Harvester Revenue by 50%,675
+144,2,Magnetic Lunar Dust Harvester Mastery,6568408355,2.0,Double Lunar Dust Harvester Revenue,700
+145,2,Cryo Lunar Dust Harvester Augmentation,9852612533,1.5,Increase Lunar Dust Harvester Revenue by 50%,725
+146,2,Cosmic Lunar Dust Harvester Augmentation,14778918800,1.5,Increase Lunar Dust Harvester Revenue by 50%,750
+147,2,Nebula-Infused Lunar Dust Harvester Augmentation,22168378200,1.5,Increase Lunar Dust Harvester Revenue by 50%,775
+148,2,Solar Lunar Dust Harvester Mastery,33252567300,2.0,Double Lunar Dust Harvester Revenue,800
+149,2,Regolith Lunar Dust Harvester Augmentation,49878850951,1.5,Increase Lunar Dust Harvester Revenue by 50%,825
+150,2,Mass-Spec Lunar Dust Harvester Augmentation,74818276426,1.5,Increase Lunar Dust Harvester Revenue by 50%,850
+151,2,Density Lunar Dust Harvester Augmentation,112227414640,1.5,Increase Lunar Dust Harvester Revenue by 50%,875
+152,2,Magnetic Lunar Dust Harvester Mastery,168341121960,2.0,Double Lunar Dust Harvester Revenue,900
+153,2,Cryo Lunar Dust Harvester Augmentation,252511682940,1.5,Increase Lunar Dust Harvester Revenue by 50%,925
+154,2,Cosmic Lunar Dust Harvester Augmentation,378767524410,1.5,Increase Lunar Dust Harvester Revenue by 50%,950
+155,2,Nebula-Infused Lunar Dust Harvester Augmentation,568151286615,1.5,Increase Lunar Dust Harvester Revenue by 50%,975
+156,2,Solar Lunar Dust Harvester Mastery,852226929923,2.0,Double Lunar Dust Harvester Revenue,1000
+157,3,Auto-Siphon Methane Ice Extractor Augmentation,150000000,1.5,Increase Methane Ice Extractor Revenue by 50%,325
+158,3,Jovian Methane Ice Extractor Augmentation,225000000,1.5,Increase Methane Ice Extractor Revenue by 50%,350
+159,3,Hydro-Cryo Methane Ice Extractor Augmentation,337500000,1.5,Increase Methane Ice Extractor Revenue by 50%,375
+160,3,Thermal Methane Ice Extractor Mastery,506250000,2.0,Double Methane Ice Extractor Revenue,400
+161,3,Sonic Methane Ice Extractor Augmentation,759375000,1.5,Increase Methane Ice Extractor Revenue by 50%,425
+162,3,Deep-Core Methane Ice Extractor Augmentation,1139062500,1.5,Increase Methane Ice Extractor Revenue by 50%,450
+163,3,Liquefaction Methane Ice Extractor Augmentation,1708593750,1.5,Increase Methane Ice Extractor Revenue by 50%,475
+164,3,Isotope Methane Ice Extractor Mastery,2562890625,2.0,Double Methane Ice Extractor Revenue,500
+165,3,Auto-Siphon Methane Ice Extractor Augmentation,3844335937,1.5,Increase Methane Ice Extractor Revenue by 50%,525
+166,3,Jovian Methane Ice Extractor Augmentation,5766503906,1.5,Increase Methane Ice Extractor Revenue by 50%,550
+167,3,Hydro-Cryo Methane Ice Extractor Augmentation,8649755859,1.5,Increase Methane Ice Extractor Revenue by 50%,575
+168,3,Thermal Methane Ice Extractor Mastery,12974633789,2.0,Double Methane Ice Extractor Revenue,600
+169,3,Sonic Methane Ice Extractor Augmentation,19461950683,1.5,Increase Methane Ice Extractor Revenue by 50%,625
+170,3,Deep-Core Methane Ice Extractor Augmentation,29192926025,1.5,Increase Methane Ice Extractor Revenue by 50%,650
+171,3,Liquefaction Methane Ice Extractor Augmentation,43789389038,1.5,Increase Methane Ice Extractor Revenue by 50%,675
+172,3,Isotope Methane Ice Extractor Mastery,65684083557,2.0,Double Methane Ice Extractor Revenue,700
+173,3,Auto-Siphon Methane Ice Extractor Augmentation,98526125335,1.5,Increase Methane Ice Extractor Revenue by 50%,725
+174,3,Jovian Methane Ice Extractor Augmentation,147789188003,1.5,Increase Methane Ice Extractor Revenue by 50%,750
+175,3,Hydro-Cryo Methane Ice Extractor Augmentation,221683782005,1.5,Increase Methane Ice Extractor Revenue by 50%,775
+176,3,Thermal Methane Ice Extractor Mastery,332525673007,2.0,Double Methane Ice Extractor Revenue,800
+177,3,Sonic Methane Ice Extractor Augmentation,498788509511,1.5,Increase Methane Ice Extractor Revenue by 50%,825
+178,3,Deep-Core Methane Ice Extractor Augmentation,748182764267,1.5,Increase Methane Ice Extractor Revenue by 50%,850
+179,3,Liquefaction Methane Ice Extractor Augmentation,1122274146401,1.5,Increase Methane Ice Extractor Revenue by 50%,875
+180,3,Isotope Methane Ice Extractor Mastery,1683411219602,2.0,Double Methane Ice Extractor Revenue,900
+181,3,Auto-Siphon Methane Ice Extractor Augmentation,2525116829404,1.5,Increase Methane Ice Extractor Revenue by 50%,925
+182,3,Jovian Methane Ice Extractor Augmentation,3787675244106,1.5,Increase Methane Ice Extractor Revenue by 50%,950
+183,3,Hydro-Cryo Methane Ice Extractor Augmentation,5681512866159,1.5,Increase Methane Ice Extractor Revenue by 50%,975
+184,3,Thermal Methane Ice Extractor Mastery,8522269299239,2.0,Double Methane Ice Extractor Revenue,1000
+185,4,Multi-Phase Deep-Core Drill Rig Augmentation,1500000000,1.5,Increase Deep-Core Drill Rig Revenue by 50%,325
+186,4,Wormhole Deep-Core Drill Rig Augmentation,2250000000,1.5,Increase Deep-Core Drill Rig Revenue by 50%,350
+187,4,Mantle-Tapping Deep-Core Drill Rig Augmentation,3375000000,1.5,Increase Deep-Core Drill Rig Revenue by 50%,375
+188,4,Tungsten Deep-Core Drill Rig Mastery,5062500000,2.0,Double Deep-Core Drill Rig Revenue,400
+189,4,Modular Deep-Core Drill Rig Augmentation,7593750000,1.5,Increase Deep-Core Drill Rig Revenue by 50%,425
+190,4,Seismic Deep-Core Drill Rig Augmentation,11390625000,1.5,Increase Deep-Core Drill Rig Revenue by 50%,450
+191,4,Magma Deep-Core Drill Rig Augmentation,17085937500,1.5,Increase Deep-Core Drill Rig Revenue by 50%,475
+192,4,Planetary Deep-Core Drill Rig Mastery,25628906250,2.0,Double Deep-Core Drill Rig Revenue,500
+193,4,Multi-Phase Deep-Core Drill Rig Augmentation,38443359375,1.5,Increase Deep-Core Drill Rig Revenue by 50%,525
+194,4,Wormhole Deep-Core Drill Rig Augmentation,57665039062,1.5,Increase Deep-Core Drill Rig Revenue by 50%,550
+195,4,Mantle-Tapping Deep-Core Drill Rig Augmentation,86497558593,1.5,Increase Deep-Core Drill Rig Revenue by 50%,575
+196,4,Tungsten Deep-Core Drill Rig Mastery,129746337890,2.0,Double Deep-Core Drill Rig Revenue,600
+197,4,Modular Deep-Core Drill Rig Augmentation,194619506835,1.5,Increase Deep-Core Drill Rig Revenue by 50%,625
+198,4,Seismic Deep-Core Drill Rig Augmentation,291929260253,1.5,Increase Deep-Core Drill Rig Revenue by 50%,650
+199,4,Magma Deep-Core Drill Rig Augmentation,437893890380,1.5,Increase Deep-Core Drill Rig Revenue by 50%,675
+200,4,Planetary Deep-Core Drill Rig Mastery,656840835571,2.0,Double Deep-Core Drill Rig Revenue,700
+201,4,Multi-Phase Deep-Core Drill Rig Augmentation,985261253356,1.5,Increase Deep-Core Drill Rig Revenue by 50%,725
+202,4,Wormhole Deep-Core Drill Rig Augmentation,1477891880035,1.5,Increase Deep-Core Drill Rig Revenue by 50%,750
+203,4,Mantle-Tapping Deep-Core Drill Rig Augmentation,2216837820053,1.5,Increase Deep-Core Drill Rig Revenue by 50%,775
+204,4,Tungsten Deep-Core Drill Rig Mastery,3325256730079,2.0,Double Deep-Core Drill Rig Revenue,800
+205,4,Modular Deep-Core Drill Rig Augmentation,4987885095119,1.5,Increase Deep-Core Drill Rig Revenue by 50%,825
+206,4,Seismic Deep-Core Drill Rig Augmentation,7481827642679,1.5,Increase Deep-Core Drill Rig Revenue by 50%,850
+207,4,Magma Deep-Core Drill Rig Augmentation,11222741464018,1.5,Increase Deep-Core Drill Rig Revenue by 50%,875
+208,4,Planetary Deep-Core Drill Rig Mastery,16834112196028,2.0,Double Deep-Core Drill Rig Revenue,900
+209,4,Multi-Phase Deep-Core Drill Rig Augmentation,25251168294042,1.5,Increase Deep-Core Drill Rig Revenue by 50%,925
+210,4,Wormhole Deep-Core Drill Rig Augmentation,37876752441063,1.5,Increase Deep-Core Drill Rig Revenue by 50%,950
+211,4,Mantle-Tapping Deep-Core Drill Rig Augmentation,56815128661595,1.5,Increase Deep-Core Drill Rig Revenue by 50%,975
+212,4,Tungsten Deep-Core Drill Rig Mastery,85222692992392,2.0,Double Deep-Core Drill Rig Revenue,1000
+213,5,Higgs Exotic Gas Processor Augmentation,15000000000,1.5,Increase Exotic Gas Processor Revenue by 50%,325
+214,5,Sentient Exotic Gas Processor Augmentation,22500000000,1.5,Increase Exotic Gas Processor Revenue by 50%,350
+215,5,Interstellar Exotic Gas Processor Augmentation,33750000000,1.5,Increase Exotic Gas Processor Revenue by 50%,375
+216,5,Cryo-Compression Exotic Gas Processor Mastery,50625000000,2.0,Double Exotic Gas Processor Revenue,400
+217,5,Plasma Exotic Gas Processor Augmentation,75937500000,1.5,Increase Exotic Gas Processor Revenue by 50%,425
+218,5,Fusion Exotic Gas Processor Augmentation,113906250000,1.5,Increase Exotic Gas Processor Revenue by 50%,450
+219,5,Zero-Point Exotic Gas Processor Augmentation,170859375000,1.5,Increase Exotic Gas Processor Revenue by 50%,475
+220,5,Temporal Exotic Gas Processor Mastery,256289062500,2.0,Double Exotic Gas Processor Revenue,500
+221,5,Higgs Exotic Gas Processor Augmentation,384433593750,1.5,Increase Exotic Gas Processor Revenue by 50%,525
+222,5,Sentient Exotic Gas Processor Augmentation,576650390625,1.5,Increase Exotic Gas Processor Revenue by 50%,550
+223,5,Interstellar Exotic Gas Processor Augmentation,864975585937,1.5,Increase Exotic Gas Processor Revenue by 50%,575
+224,5,Cryo-Compression Exotic Gas Processor Mastery,1297463378906,2.0,Double Exotic Gas Processor Revenue,600
+225,5,Plasma Exotic Gas Processor Augmentation,1946195068359,1.5,Increase Exotic Gas Processor Revenue by 50%,625
+226,5,Fusion Exotic Gas Processor Augmentation,2919292602539,1.5,Increase Exotic Gas Processor Revenue by 50%,650
+227,5,Zero-Point Exotic Gas Processor Augmentation,4378938903808,1.5,Increase Exotic Gas Processor Revenue by 50%,675
+228,5,Temporal Exotic Gas Processor Mastery,6568408355712,2.0,Double Exotic Gas Processor Revenue,700
+229,5,Higgs Exotic Gas Processor Augmentation,9852612533569,1.5,Increase Exotic Gas Processor Revenue by 50%,725
+230,5,Sentient Exotic Gas Processor Augmentation,14778918800354,1.5,Increase Exotic Gas Processor Revenue by 50%,750
+231,5,Interstellar Exotic Gas Processor Augmentation,22168378200531,1.5,Increase Exotic Gas Processor Revenue by 50%,775
+232,5,Cryo-Compression Exotic Gas Processor Mastery,33252567300796,2.0,Double Exotic Gas Processor Revenue,800
+233,5,Plasma Exotic Gas Processor Augmentation,49878850951194,1.5,Increase Exotic Gas Processor Revenue by 50%,825
+234,5,Fusion Exotic Gas Processor Augmentation,74818276426792,1.5,Increase Exotic Gas Processor Revenue by 50%,850
+235,5,Zero-Point Exotic Gas Processor Augmentation,112227414640188,1.5,Increase Exotic Gas Processor Revenue by 50%,875
+236,5,Temporal Exotic Gas Processor Mastery,168341121960282,2.0,Double Exotic Gas Processor Revenue,900
+237,5,Higgs Exotic Gas Processor Augmentation,252511682940423,1.5,Increase Exotic Gas Processor Revenue by 50%,925
+238,5,Sentient Exotic Gas Processor Augmentation,378767524410635,1.5,Increase Exotic Gas Processor Revenue by 50%,950
+239,5,Interstellar Exotic Gas Processor Augmentation,568151286615952,1.5,Increase Exotic Gas Processor Revenue by 50%,975
+240,5,Cryo-Compression Exotic Gas Processor Mastery,852226929923929,2.0,Double Exotic Gas Processor Revenue,1000
+241,6,Kuiper Asteroid Surface Scraper Augmentation,150000000000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,325
+242,6,Centaur Asteroid Surface Scraper Augmentation,225000000000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,350
+243,6,Belt-Wide Asteroid Surface Scraper Augmentation,337500000000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,375
+244,6,Inertial Asteroid Surface Scraper Mastery,506250000000,2.0,Double Asteroid Surface Scraper Revenue,400
+245,6,Nanobot Asteroid Surface Scraper Augmentation,759375000000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,425
+246,6,Enhanced Asteroid Surface Scraper Augmentation,1139062500000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,450
+247,6,Cloaking Asteroid Surface Scraper Augmentation,1708593750000,1.5,Increase Asteroid Surface Scraper Revenue by 50%,475
+248,6,Microgravity Asteroid Surface Scraper Mastery,2562890625000,2.0,Double Asteroid Surface Scraper Revenue,500
+249,6,Kuiper Asteroid Surface Scraper Augmentation,3844335937500,1.5,Increase Asteroid Surface Scraper Revenue by 50%,525
+250,6,Centaur Asteroid Surface Scraper Augmentation,5766503906250,1.5,Increase Asteroid Surface Scraper Revenue by 50%,550
+251,6,Belt-Wide Asteroid Surface Scraper Augmentation,8649755859375,1.5,Increase Asteroid Surface Scraper Revenue by 50%,575
+252,6,Inertial Asteroid Surface Scraper Mastery,12974633789062,2.0,Double Asteroid Surface Scraper Revenue,600
+253,6,Nanobot Asteroid Surface Scraper Augmentation,19461950683593,1.5,Increase Asteroid Surface Scraper Revenue by 50%,625
+254,6,Enhanced Asteroid Surface Scraper Augmentation,29192926025390,1.5,Increase Asteroid Surface Scraper Revenue by 50%,650
+255,6,Cloaking Asteroid Surface Scraper Augmentation,43789389038085,1.5,Increase Asteroid Surface Scraper Revenue by 50%,675
+256,6,Microgravity Asteroid Surface Scraper Mastery,65684083557128,2.0,Double Asteroid Surface Scraper Revenue,700
+257,6,Kuiper Asteroid Surface Scraper Augmentation,98526125335693,1.5,Increase Asteroid Surface Scraper Revenue by 50%,725
+258,6,Centaur Asteroid Surface Scraper Augmentation,147789188003540,1.5,Increase Asteroid Surface Scraper Revenue by 50%,750
+259,6,Belt-Wide Asteroid Surface Scraper Augmentation,221683782005310,1.5,Increase Asteroid Surface Scraper Revenue by 50%,775
+260,6,Inertial Asteroid Surface Scraper Mastery,332525673007965,2.0,Double Asteroid Surface Scraper Revenue,800
+261,6,Nanobot Asteroid Surface Scraper Augmentation,498788509511947,1.5,Increase Asteroid Surface Scraper Revenue by 50%,825
+262,6,Enhanced Asteroid Surface Scraper Augmentation,748182764267921,1.5,Increase Asteroid Surface Scraper Revenue by 50%,850
+263,6,Cloaking Asteroid Surface Scraper Augmentation,1122274146401882,1.5,Increase Asteroid Surface Scraper Revenue by 50%,875
+264,6,Microgravity Asteroid Surface Scraper Mastery,1683411219602823,2.0,Double Asteroid Surface Scraper Revenue,900
+265,6,Kuiper Asteroid Surface Scraper Augmentation,2525116829404235,1.5,Increase Asteroid Surface Scraper Revenue by 50%,925
+266,6,Centaur Asteroid Surface Scraper Augmentation,3787675244106352,1.5,Increase Asteroid Surface Scraper Revenue by 50%,950
+267,6,Belt-Wide Asteroid Surface Scraper Augmentation,5681512866159528,1.5,Increase Asteroid Surface Scraper Revenue by 50%,975
+268,6,Inertial Asteroid Surface Scraper Mastery,8522269299239293,2.0,Double Asteroid Surface Scraper Revenue,1000
+269,7,Global Titan Hydrocarbon Refinery Augmentation,1500000000000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,325
+270,7,Cryo-Tidal Titan Hydrocarbon Refinery Augmentation,2250000000000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,350
+271,7,Triton-Linking Titan Hydrocarbon Refinery Augmentation,3375000000000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,375
+272,7,Atmospheric Titan Hydrocarbon Refinery Mastery,5062500000000,2.0,Double Titan Hydrocarbon Refinery Revenue,400
+273,7,Logistics Titan Hydrocarbon Refinery Augmentation,7593750000000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,425
+274,7,Molecular Titan Hydrocarbon Refinery Augmentation,11390625000000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,450
+275,7,Bio-Hydro Titan Hydrocarbon Refinery Augmentation,17085937500000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,475
+276,7,Pressure Titan Hydrocarbon Refinery Mastery,25628906250000,2.0,Double Titan Hydrocarbon Refinery Revenue,500
+277,7,Global Titan Hydrocarbon Refinery Augmentation,38443359375000,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,525
+278,7,Cryo-Tidal Titan Hydrocarbon Refinery Augmentation,57665039062500,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,550
+279,7,Triton-Linking Titan Hydrocarbon Refinery Augmentation,86497558593750,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,575
+280,7,Atmospheric Titan Hydrocarbon Refinery Mastery,129746337890625,2.0,Double Titan Hydrocarbon Refinery Revenue,600
+281,7,Logistics Titan Hydrocarbon Refinery Augmentation,194619506835937,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,625
+282,7,Molecular Titan Hydrocarbon Refinery Augmentation,291929260253906,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,650
+283,7,Bio-Hydro Titan Hydrocarbon Refinery Augmentation,437893890380859,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,675
+284,7,Pressure Titan Hydrocarbon Refinery Mastery,656840835571289,2.0,Double Titan Hydrocarbon Refinery Revenue,700
+285,7,Global Titan Hydrocarbon Refinery Augmentation,985261253356933,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,725
+286,7,Cryo-Tidal Titan Hydrocarbon Refinery Augmentation,1477891880035400,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,750
+287,7,Triton-Linking Titan Hydrocarbon Refinery Augmentation,2216837820053100,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,775
+288,7,Atmospheric Titan Hydrocarbon Refinery Mastery,3325256730079651,2.0,Double Titan Hydrocarbon Refinery Revenue,800
+289,7,Logistics Titan Hydrocarbon Refinery Augmentation,4987885095119476,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,825
+290,7,Molecular Titan Hydrocarbon Refinery Augmentation,7481827642679214,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,850
+291,7,Bio-Hydro Titan Hydrocarbon Refinery Augmentation,11222741464018822,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,875
+292,7,Pressure Titan Hydrocarbon Refinery Mastery,16834112196028232,2.0,Double Titan Hydrocarbon Refinery Revenue,900
+293,7,Global Titan Hydrocarbon Refinery Augmentation,25251168294042348,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,925
+294,7,Cryo-Tidal Titan Hydrocarbon Refinery Augmentation,37876752441063520,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,950
+295,7,Triton-Linking Titan Hydrocarbon Refinery Augmentation,56815128661595288,1.5,Increase Titan Hydrocarbon Refinery Revenue by 50%,975
+296,7,Atmospheric Titan Hydrocarbon Refinery Mastery,85222692992392928,2.0,Double Titan Hydrocarbon Refinery Revenue,1000
+297,8,Parallel Quantum Crystal Synthesizer Augmentation,15000000000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,325
+298,8,Universal Quantum Crystal Synthesizer Augmentation,22500000000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,350
+299,8,Cosmic-Loom Quantum Crystal Synthesizer Augmentation,33750000000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,375
+300,8,Lattice Quantum Crystal Synthesizer Mastery,50625000000000,2.0,Double Quantum Crystal Synthesizer Revenue,400
+301,8,Zero-G Quantum Crystal Synthesizer Augmentation,75937500000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,425
+302,8,Entangled Quantum Crystal Synthesizer Augmentation,113906250000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,450
+303,8,Higher-Dimensional Quantum Crystal Synthesizer Augmentation,170859375000000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,475
+304,8,Space-Time Quantum Crystal Synthesizer Mastery,256289062500000,2.0,Double Quantum Crystal Synthesizer Revenue,500
+305,8,Parallel Quantum Crystal Synthesizer Augmentation,384433593750000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,525
+306,8,Universal Quantum Crystal Synthesizer Augmentation,576650390625000,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,550
+307,8,Cosmic-Loom Quantum Crystal Synthesizer Augmentation,864975585937500,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,575
+308,8,Lattice Quantum Crystal Synthesizer Mastery,1297463378906250,2.0,Double Quantum Crystal Synthesizer Revenue,600
+309,8,Zero-G Quantum Crystal Synthesizer Augmentation,1946195068359375,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,625
+310,8,Entangled Quantum Crystal Synthesizer Augmentation,2919292602539062,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,650
+311,8,Higher-Dimensional Quantum Crystal Synthesizer Augmentation,4378938903808594,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,675
+312,8,Space-Time Quantum Crystal Synthesizer Mastery,6568408355712891,2.0,Double Quantum Crystal Synthesizer Revenue,700
+313,8,Parallel Quantum Crystal Synthesizer Augmentation,9852612533569336,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,725
+314,8,Universal Quantum Crystal Synthesizer Augmentation,14778918800354004,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,750
+315,8,Cosmic-Loom Quantum Crystal Synthesizer Augmentation,22168378200531004,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,775
+316,8,Lattice Quantum Crystal Synthesizer Mastery,33252567300796508,2.0,Double Quantum Crystal Synthesizer Revenue,800
+317,8,Zero-G Quantum Crystal Synthesizer Augmentation,49878850951194760,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,825
+318,8,Entangled Quantum Crystal Synthesizer Augmentation,74818276426792144,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,850
+319,8,Higher-Dimensional Quantum Crystal Synthesizer Augmentation,112227414640188224,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,875
+320,8,Space-Time Quantum Crystal Synthesizer Mastery,168341121960282336,2.0,Double Quantum Crystal Synthesizer Revenue,900
+321,8,Parallel Quantum Crystal Synthesizer Augmentation,252511682940423488,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,925
+322,8,Universal Quantum Crystal Synthesizer Augmentation,378767524410635264,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,950
+323,8,Cosmic-Loom Quantum Crystal Synthesizer Augmentation,568151286615952832,1.5,Increase Quantum Crystal Synthesizer Revenue by 50%,975
+324,8,Lattice Quantum Crystal Synthesizer Mastery,852226929923929216,2.0,Double Quantum Crystal Synthesizer Revenue,1000
+325,9,Exotic Dark Matter Accumulator Augmentation,150000000000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,325
+326,9,Intergalactic Dark Matter Accumulator Augmentation,225000000000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,350
+327,9,Void-Lord Dark Matter Accumulator Augmentation,337500000000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,375
+328,9,Vacuum Dark Matter Accumulator Mastery,506250000000000,2.0,Double Dark Matter Accumulator Revenue,400
+329,9,Hawking Dark Matter Accumulator Augmentation,759375000000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,425
+330,9,Anti-Matter Dark Matter Accumulator Augmentation,1139062500000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,450
+331,9,Micro-Singularity Dark Matter Accumulator Augmentation,1708593750000000,1.5,Increase Dark Matter Accumulator Revenue by 50%,475
+332,9,Event-Horizon Dark Matter Accumulator Mastery,2562890625000000,2.0,Double Dark Matter Accumulator Revenue,500
+333,9,Exotic Dark Matter Accumulator Augmentation,3844335937500000,1.5,Increase Dark Matter Accumulator Revenue by 50%,525
+334,9,Intergalactic Dark Matter Accumulator Augmentation,5766503906250000,1.5,Increase Dark Matter Accumulator Revenue by 50%,550
+335,9,Void-Lord Dark Matter Accumulator Augmentation,8649755859375000,1.5,Increase Dark Matter Accumulator Revenue by 50%,575
+336,9,Vacuum Dark Matter Accumulator Mastery,12974633789062500,2.0,Double Dark Matter Accumulator Revenue,600
+337,9,Hawking Dark Matter Accumulator Augmentation,19461950683593752,1.5,Increase Dark Matter Accumulator Revenue by 50%,625
+338,9,Anti-Matter Dark Matter Accumulator Augmentation,29192926025390624,1.5,Increase Dark Matter Accumulator Revenue by 50%,650
+339,9,Micro-Singularity Dark Matter Accumulator Augmentation,43789389038085936,1.5,Increase Dark Matter Accumulator Revenue by 50%,675
+340,9,Event-Horizon Dark Matter Accumulator Mastery,65684083557128904,2.0,Double Dark Matter Accumulator Revenue,700
+341,9,Exotic Dark Matter Accumulator Augmentation,98526125335693360,1.5,Increase Dark Matter Accumulator Revenue by 50%,725
+342,9,Intergalactic Dark Matter Accumulator Augmentation,147789188003540032,1.5,Increase Dark Matter Accumulator Revenue by 50%,750
+343,9,Void-Lord Dark Matter Accumulator Augmentation,221683782005310048,1.5,Increase Dark Matter Accumulator Revenue by 50%,775
+344,9,Vacuum Dark Matter Accumulator Mastery,332525673007965056,2.0,Double Dark Matter Accumulator Revenue,800
+345,9,Hawking Dark Matter Accumulator Augmentation,498788509511947648,1.5,Increase Dark Matter Accumulator Revenue by 50%,825
+346,9,Anti-Matter Dark Matter Accumulator Augmentation,748182764267921408,1.5,Increase Dark Matter Accumulator Revenue by 50%,850
+347,9,Micro-Singularity Dark Matter Accumulator Augmentation,1122274146401882112,1.5,Increase Dark Matter Accumulator Revenue by 50%,875
+348,9,Event-Horizon Dark Matter Accumulator Mastery,1683411219602823168,2.0,Double Dark Matter Accumulator Revenue,900
+349,9,Exotic Dark Matter Accumulator Augmentation,2525116829404234752,1.5,Increase Dark Matter Accumulator Revenue by 50%,925
+350,9,Intergalactic Dark Matter Accumulator Augmentation,3787675244106352128,1.5,Increase Dark Matter Accumulator Revenue by 50%,950
+351,9,Void-Lord Dark Matter Accumulator Augmentation,5681512866159528960,1.5,Increase Dark Matter Accumulator Revenue by 50%,975
+352,9,Vacuum Dark Matter Accumulator Mastery,8522269299239292928,2.0,Double Dark Matter Accumulator Revenue,1000
+353,10,Cosmic-String Singularity Energy Tap Augmentation,1500000000000000,1.5,Increase Singularity Energy Tap Revenue by 50%,325
+354,10,Multiverse Singularity Energy Tap Augmentation,2250000000000000,1.5,Increase Singularity Energy Tap Revenue by 50%,350
+355,10,Omega-Point Singularity Energy Tap Augmentation,3375000000000000,1.5,Increase Singularity Energy Tap Revenue by 50%,375
+356,10,Regulator Singularity Energy Tap Mastery,5062500000000000,2.0,Double Singularity Energy Tap Revenue,400
+357,10,Dyson Singularity Energy Tap Augmentation,7593750000000000,1.5,Increase Singularity Energy Tap Revenue by 50%,425
+358,10,Stabilizer Singularity Energy Tap Augmentation,11390625000000000,1.5,Increase Singularity Energy Tap Revenue by 50%,450
+359,10,Parallel-Reality Singularity Energy Tap Augmentation,17085937500000000,1.5,Increase Singularity Energy Tap Revenue by 50%,475
+360,10,Eternal Singularity Energy Tap Mastery,25628906250000000,2.0,Double Singularity Energy Tap Revenue,500
+361,10,Cosmic-String Singularity Energy Tap Augmentation,38443359375000000,1.5,Increase Singularity Energy Tap Revenue by 50%,525
+362,10,Multiverse Singularity Energy Tap Augmentation,57665039062500000,1.5,Increase Singularity Energy Tap Revenue by 50%,550
+363,10,Omega-Point Singularity Energy Tap Augmentation,86497558593750000,1.5,Increase Singularity Energy Tap Revenue by 50%,575
+364,10,Regulator Singularity Energy Tap Mastery,129746337890624992,2.0,Double Singularity Energy Tap Revenue,600
+365,10,Dyson Singularity Energy Tap Augmentation,194619506835937504,1.5,Increase Singularity Energy Tap Revenue by 50%,625
+366,10,Stabilizer Singularity Energy Tap Augmentation,291929260253906240,1.5,Increase Singularity Energy Tap Revenue by 50%,650
+367,10,Parallel-Reality Singularity Energy Tap Augmentation,437893890380859392,1.5,Increase Singularity Energy Tap Revenue by 50%,675
+368,10,Eternal Singularity Energy Tap Mastery,656840835571289088,2.0,Double Singularity Energy Tap Revenue,700
+369,10,Cosmic-String Singularity Energy Tap Augmentation,985261253356933632,1.5,Increase Singularity Energy Tap Revenue by 50%,725
+370,10,Multiverse Singularity Energy Tap Augmentation,1477891880035400448,1.5,Increase Singularity Energy Tap Revenue by 50%,750
+371,10,Omega-Point Singularity Energy Tap Augmentation,2216837820053100544,1.5,Increase Singularity Energy Tap Revenue by 50%,775
+372,10,Regulator Singularity Energy Tap Mastery,3325256730079650816,2.0,Double Singularity Energy Tap Revenue,800
+373,10,Dyson Singularity Energy Tap Augmentation,4987885095119476736,1.5,Increase Singularity Energy Tap Revenue by 50%,825
+374,10,Stabilizer Singularity Energy Tap Augmentation,7481827642679214080,1.5,Increase Singularity Energy Tap Revenue by 50%,850
+375,10,Parallel-Reality Singularity Energy Tap Augmentation,11222741464018821120,1.5,Increase Singularity Energy Tap Revenue by 50%,875
+376,10,Eternal Singularity Energy Tap Mastery,16834112196028231680,2.0,Double Singularity Energy Tap Revenue,900
+377,10,Cosmic-String Singularity Energy Tap Augmentation,25251168294042349568,1.5,Increase Singularity Energy Tap Revenue by 50%,925
+378,10,Multiverse Singularity Energy Tap Augmentation,37876752441063522304,1.5,Increase Singularity Energy Tap Revenue by 50%,950
+379,10,Omega-Point Singularity Energy Tap Augmentation,56815128661595283456,1.5,Increase Singularity Energy Tap Revenue by 50%,975
+380,10,Regulator Singularity Energy Tap Mastery,85222692992392921088,2.0,Double Singularity Energy Tap Revenue,1000

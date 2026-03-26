@@ -1,7 +1,7 @@
 <Window x:Class="IncrementalGame.Net.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Incremental Business Empire (.NET)" Height="720" Width="1280"
+        Title="Incremental Business Empire (.NET)" Height="1280" Width="1920"
         WindowStartupLocation="CenterScreen">
     <Grid Margin="10">
         <Grid.RowDefinitions>
@@ -34,6 +34,16 @@
                             <RadioButton x:Name="BuyMax" Content="Max" GroupName="BuyMult" Margin="5,0" Checked="BuyMultiplier_Checked"/>
                         </StackPanel>
                     </Border>
+
+                    <!-- Test Multiplier (Admin/Debug) -->
+                    <Border Margin="15,0,0,0" BorderBrush="#FFCCCC" BorderThickness="1" CornerRadius="5" Padding="10">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🧪 Test Boost:" VerticalAlignment="Center" Margin="0,0,5,0" FontWeight="SemiBold" Foreground="#CC0000"/>
+                            <RadioButton x:Name="Test1" Content="x1" IsChecked="True" GroupName="TestMult" Margin="5,0" Checked="TestMultiplier_Checked"/>
+                            <RadioButton x:Name="Test10" Content="x1000" GroupName="TestMult" Margin="5,0" Checked="TestMultiplier_Checked"/>
+                            <RadioButton x:Name="Test100" Content="x1000000" GroupName="TestMult" Margin="5,0" Checked="TestMultiplier_Checked"/>
+                        </StackPanel>
+                    </Border>
                 </StackPanel>
 
                 <!-- Audio placeholder -->
@@ -48,7 +58,7 @@
         <!-- Main Content (Businesses and Upgrades) -->
         <TabControl Grid.Row="1" x:Name="MainTabControl" SelectionChanged="MainTabControl_SelectionChanged">
             <!-- Businesses Tab -->
-            <TabItem Header="Businesses" FontSize="14">
+            <TabItem Header="Production Lines" FontSize="14">
                 <ScrollViewer VerticalScrollBarVisibility="Auto">
                     <ItemsControl x:Name="BusinessesItemsControl" Margin="10">
                         <ItemsControl.ItemsPanel>

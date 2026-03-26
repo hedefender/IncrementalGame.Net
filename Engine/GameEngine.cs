@@ -25,6 +25,8 @@ namespace IncrementalGame.Net.Engine
         public List<BusinessLogic> Businesses { get; private set; } = new();
         public List<Upgrade> Upgrades { get; private set; } = new();
         public List<Achievement> Achievements { get; private set; } = new List<Achievement>();
+        
+        public double TestMultiplier { get; set; } = 1.0;
 
         public double Money => _money;
         public double TargetMoney => _targetMoney;
@@ -302,6 +304,7 @@ namespace IncrementalGame.Net.Engine
                 if (bLogic.CanProduce())
                 {
                     double revenue = bLogic.Produce(activeUpgrades, unlockedAchievements);
+                    revenue *= TestMultiplier; // Apply Test Multiplier
                     if (revenue > 0)
                     {
                         _money += revenue;
@@ -330,6 +333,7 @@ namespace IncrementalGame.Net.Engine
                 if (bLogic.Model.Owned > 0)
                 {
                     double revenue = bLogic.GetCurrentRevenue(activeUpgrades, unlockedAchievements);
+                    revenue *= TestMultiplier; // Apply Test Multiplier
                     double timeInSeconds = (bLogic.Model.ProdSpeed * 10) / 1000.0;
                     if (timeInSeconds > 0)
                     {

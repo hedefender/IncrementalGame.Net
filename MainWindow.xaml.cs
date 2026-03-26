@@ -333,6 +333,17 @@ namespace IncrementalGame.Net
             UpdateUI(); // Refresh costs on buttons
         }
 
+        private void TestMultiplier_Checked(object sender, RoutedEventArgs e)
+        {
+            if (_engine == null) return;
+
+            if (Test1.IsChecked == true) _engine.TestMultiplier = 1.0;
+            else if (Test10.IsChecked == true) _engine.TestMultiplier = 1000.0;
+            else if (Test100.IsChecked == true) _engine.TestMultiplier = 1000000.0;
+
+            UpdateUI(); // Refresh RPS and Revenue displays
+        }
+
         private async void BuyBusiness_Click(object sender, RoutedEventArgs e)
         {
             if (sender is Button btn && btn.Tag is BusinessLogic bLogic)
